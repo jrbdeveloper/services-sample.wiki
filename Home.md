@@ -1,0 +1,1 @@
+This project represents a sample application for the purposes of exploring REST services and ideas on micro-services. Start by looking in the Documentation directory for visuals and written information about this project. I will publish tutorials for how to configure IIS and Visual Studio to build and deploy in a way that allows you to run the application and all of its services.
