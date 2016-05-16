@@ -1,0 +1,1 @@
+This will be the instructions for settings up Visual Studio deployments for each service and app.
