@@ -13,3 +13,5 @@ Agent must be able to do the following with their Client list
 * View a Client
 
 Agent must be able to view a page that shows the listing of Properties that Clients have "Liked" and want to be shown.
+
+User must be able to view a page that allows them to view Property listings so that they can "Like" them so that they can be shown them.
