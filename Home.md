@@ -1,1 +1,3 @@
 This project represents a sample application for the purposes of exploring REST services and ideas on micro-services. Start by looking in the Documentation directory for visuals and written information about this project. I will publish tutorials for how to configure IIS and Visual Studio to build and deploy in a way that allows you to run the application and all of its services.
+
+Inside each project folder you will find a folder called Sql. Inside that folder you will find a .sql script that will allow you to create the database and tables necessary to host and run the application and services.
